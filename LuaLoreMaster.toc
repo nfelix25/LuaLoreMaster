@@ -1,0 +1,6 @@
+## Interface: 120001
+## Title: Epic Addon!
+## Author: John Doe
+## Version: 1.0
+
+main.lua
